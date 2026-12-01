@@ -6,7 +6,6 @@ Hackathon with ILMUcode
 ## What's in this repo
 - `index.html` — showcase page + interactive **parent demo** (EN / BM)
 - `data.js` — fictional demo data and UI strings (edit content here only)
-- `ILMUCODE_FLOW.md` — token-saving build flow for ILMUcode
 - `.nojekyll` — plain static hosting on GitHub Pages
 
 ## Parent demo
