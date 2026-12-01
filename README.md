@@ -1,7 +1,7 @@
 # Nzixo
 Extracurricular learning guide for **Malaysia** — one place for children (6–12), teens (13–17), parents and institutions to find free, low-cost or sponsored clubs, classes and programmes.
 
-Hackathon under ILMU YTL · developer Jane
+Hackathon with ILMUcode
 
 ## What's in this repo
 - `index.html` — showcase page + interactive **parent demo** (EN / BM)
@@ -17,4 +17,3 @@ Free and sponsored options first · four programme languages (BM, EN, 中文, �
 
 > All data is fictional.
 
-Inspired by the showcase format of [High Five Heilbronn](https://github.com/ksmdyn5m5g-lgtm/high-five-heilbronn).
